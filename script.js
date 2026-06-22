@@ -80,7 +80,7 @@ document.querySelectorAll("form").forEach((form) => {
     event.preventDefault();
     const note = form.querySelector(".form-note");
     if (note) {
-      note.textContent = "Thank you. AABAX will contact you shortly.";
+      note.textContent = form.dataset.success || "Thank you. AABAX will contact you shortly.";
     }
     form.reset();
   });
